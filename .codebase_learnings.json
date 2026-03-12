@@ -1,0 +1,52 @@
+{
+  "project": "Pipeline E2E Validation CLI",
+  "tech_stack": ["Python 3.11+", "Click", "PyYAML", "requests", "watchdog", "SQLite"],
+  "codebase_patterns": {
+    "framework": "Python CLI with Click",
+    "file_structure": {
+      "source": "src/ directory (cli.py, config.py, database.py, validator.py, monitor.py, workload.py, watcher.py, reporter.py, pipeline.py, main.py)",
+      "tests": "tests/ directory (test_cli.py, test_config.py, test_pipeline.py, test_validator.py, test_watcher.py)",
+      "docs": "docs/ directory (usage.md, configuration.md, examples.md)",
+      "config": "config/ directory (pipeline-example.yml)"
+    },
+    "run_tests": "source venv/bin/activate && pytest tests/ -v",
+    "run_cli": "source venv/bin/activate && python -m src.cli --help",
+    "install": "pip install -r requirements.txt && pip install -e ."
+  },
+  "common_mistakes_to_avoid": [
+    "CRITICAL: Always use context managers (with Database() as db:) - never let DB connections leak",
+    "HIGH: Validate timeout/poll_interval are positive numbers in config parser",
+    "HIGH: Use tempfile.gettempdir() instead of hardcoded /tmp for cross-platform support",
+    "HIGH: Use DatetimeEncoder when json.dumps() might encounter datetime objects",
+    "MEDIUM: HTTP stage must have 'endpoint' field, file stage must have 'watch_path'",
+    "MEDIUM: Only 'http' and 'file' stage types are supported (not 'db')",
+    "LOW: Use yaml.safe_load() not yaml.load() for YAML parsing"
+  ],
+  "security_patterns": [
+    "SQL queries use parameterized statements (?) - never string concatenation",
+    "YAML uses safe_load() to prevent code execution",
+    "Database class implements __enter__/__exit__ for context manager support",
+    "Config validation rejects negative timeouts and invalid stage types"
+  ],
+  "architecture_notes": [
+    "ValidationEngine is the core orchestrator - injects workloads and monitors stages",
+    "PipelineConfig is the config parser - loads YAML and returns StageConfig dataclasses",
+    "Database is the SQLite layer - 3 tables: validation_runs, stage_results, workload_tracking",
+    "Reporter generates both text and JSON reports from database results",
+    "create_monitor() factory returns HTTPStageMonitor or FileStageMonitor based on stage type",
+    "WorkloadGenerator creates synthetic HTTP or file-based payloads with unique UUIDs"
+  ],
+  "test_patterns": [
+    "Use click.testing.CliRunner for CLI tests",
+    "Use tmp_path pytest fixture for temporary files",
+    "Use pytest.raises(ValueError) for config validation tests",
+    "Use threading for file watcher tests (run watcher in thread, create file in main)"
+  ],
+  "session_history": [
+    {
+      "session": 1,
+      "completed": ["M2A-223: File Structure & Project Setup"],
+      "remaining": ["M2A-219: CLI Interface", "M2A-213: Pipeline Config Parser", "M2A-214: Synthetic Workload Generator", "M2A-215: Stage Monitor", "M2A-216: Validation Engine", "M2A-217: Results Storage", "M2A-218: Report Generator", "M2A-211: Key Components", "M2A-220: Phase 1 Core Flow", "M2A-221: Phase 2 Timing", "M2A-222: Phase 3 Polish"]
+    }
+  ]
+}

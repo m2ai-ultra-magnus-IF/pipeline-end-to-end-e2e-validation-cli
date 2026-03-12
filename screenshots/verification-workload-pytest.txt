@@ -1,0 +1,50 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w3/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w3
+configfile: pytest.ini (WARNING: ignoring pytest config in pyproject.toml!)
+plugins: mock-3.15.1
+collecting ... collected 19 items
+
+tests/test_workload.py::test_generate_http_workload_basic PASSED         [  5%]
+tests/test_workload.py::test_generate_http_workload_with_extra_data PASSED [ 10%]
+tests/test_workload.py::test_generate_file_workload_json PASSED          [ 15%]
+tests/test_workload.py::test_generate_file_workload_xml PASSED           [ 21%]
+tests/test_workload.py::test_generate_file_workload_invalid_format PASSED [ 26%]
+tests/test_workload.py::test_generate_file_workload_creates_directory PASSED [ 31%]
+tests/test_workload.py::test_generate_json_data_without_schema PASSED    [ 36%]
+tests/test_workload.py::test_generate_json_data_with_schema PASSED       [ 42%]
+tests/test_workload.py::test_generate_json_data_schema_overrides_base PASSED [ 47%]
+tests/test_workload.py::test_generate_xml_data_without_schema PASSED     [ 52%]
+tests/test_workload.py::test_generate_xml_data_with_schema PASSED        [ 57%]
+tests/test_workload.py::test_workload_ids_are_unique PASSED              [ 63%]
+tests/test_workload.py::test_json_data_ids_are_unique PASSED             [ 68%]
+tests/test_workload.py::test_xml_data_contains_unique_ids PASSED         [ 73%]
+tests/test_workload.py::test_workload_payload_tracking_id PASSED         [ 78%]
+tests/test_workload.py::test_file_workload_payload_tracking_id PASSED    [ 84%]
+tests/test_workload.py::test_xml_data_complex_nested_structure PASSED    [ 89%]
+tests/test_workload.py::test_workload_created_at_timestamp PASSED        [ 94%]
+tests/test_workload.py::test_multiple_file_workloads_different_filenames PASSED [100%]
+
+=============================== warnings summary ===============================
+tests/test_workload.py::test_generate_http_workload_basic
+tests/test_workload.py::test_generate_http_workload_with_extra_data
+tests/test_workload.py::test_workload_ids_are_unique
+tests/test_workload.py::test_workload_ids_are_unique
+tests/test_workload.py::test_workload_ids_are_unique
+tests/test_workload.py::test_workload_payload_tracking_id
+tests/test_workload.py::test_workload_created_at_timestamp
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w3/src/workload.py:32: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "timestamp": datetime.utcnow().isoformat(),
+
+tests/test_workload.py::test_generate_http_workload_basic
+tests/test_workload.py::test_generate_http_workload_with_extra_data
+tests/test_workload.py::test_workload_ids_are_unique
+tests/test_workload.py::test_workload_ids_are_unique
+tests/test_workload.py::test_workload_ids_are_unique
+tests/test_workload.py::test_workload_payload_tracking_id
+tests/test_workload.py::test_workload_created_at_timestamp
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w3/src/workload.py:45: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    created_at=datetime.utcnow().isoformat(),
+
+tests/test_workload.py::test_generate_file_workload_json

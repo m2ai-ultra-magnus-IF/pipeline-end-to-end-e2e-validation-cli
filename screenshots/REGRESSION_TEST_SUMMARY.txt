@@ -1,0 +1,35 @@
+================================================================================
+M2A-214 SYNTHETIC WORKLOAD GENERATOR - REGRESSION TEST REPORT
+================================================================================
+Test Date: 2026-03-11
+Working Directory: /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w3
+
+OVERALL RESULT: PASS
+================================================================================
+
+NEW FEATURE TESTS (workload.py):
+  Status: 19/19 PASSED
+  Duration: 0.04s
+
+EXISTING FEATURES REGRESSION:
+  Status: 17/17 PASSED
+  Total: 36/36 PASSED
+  Duration: 0.77s
+
+MANUAL VERIFICATION:
+  Status: ALL PASSED
+  
+  - HTTP workload generation with custom extra_data
+  - JSON file workload creation and file system validation
+  - XML file workload creation and XML structure validation
+  - JSON data generation with custom schema merging
+  - XML data generation with custom schema merging
+  - Unique UUID generation across multiple calls
+
+CLI FUNCTIONALITY:
+  Status: WORKING
+
+ISSUES FOUND: none
+
+CONCLUSION: PASS - All tests successful, no regressions detected
+================================================================================

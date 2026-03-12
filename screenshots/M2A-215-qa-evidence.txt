@@ -1,0 +1,39 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- /home/apexaipc/projects/metroplex/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w0
+configfile: pytest.ini (WARNING: ignoring pytest config in pyproject.toml!)
+plugins: anyio-4.12.1, mock-3.15.1
+collecting ... collected 29 items
+
+tests/test_monitor.py::TestMonitorResult::test_monitor_result_creation PASSED [  3%]
+tests/test_monitor.py::TestMonitorResult::test_monitor_result_with_error PASSED [  6%]
+tests/test_monitor.py::TestMonitorResult::test_monitor_result_with_details PASSED [ 10%]
+tests/test_monitor.py::TestHTTPStageMonitor::test_http_monitor_success_get PASSED [ 13%]
+tests/test_monitor.py::TestHTTPStageMonitor::test_http_monitor_timeout PASSED [ 17%]
+tests/test_monitor.py::TestHTTPStageMonitor::test_http_monitor_post_method PASSED [ 20%]
+tests/test_monitor.py::TestHTTPStageMonitor::test_http_monitor_with_workload_id_get PASSED [ 24%]
+tests/test_monitor.py::TestHTTPStageMonitor::test_http_monitor_request_exception PASSED [ 27%]
+tests/test_monitor.py::TestHTTPStageMonitor::test_http_monitor_with_headers PASSED [ 31%]
+tests/test_monitor.py::TestFileStageMonitor::test_file_monitor_success PASSED [ 34%]
+tests/test_monitor.py::TestFileStageMonitor::test_file_monitor_timeout PASSED [ 37%]
+tests/test_monitor.py::TestFileStageMonitor::test_file_monitor_ignores_existing_files PASSED [ 41%]
+tests/test_monitor.py::TestFileStageMonitor::test_file_monitor_multiple_new_files PASSED [ 44%]
+tests/test_monitor.py::TestDBStageMonitor::test_db_monitor_success PASSED [ 48%]
+tests/test_monitor.py::TestDBStageMonitor::test_db_monitor_timeout PASSED [ 51%]
+tests/test_monitor.py::TestDBStageMonitor::test_db_monitor_no_results PASSED [ 55%]
+tests/test_monitor.py::TestDBStageMonitor::test_db_monitor_numeric_value PASSED [ 58%]
+tests/test_monitor.py::TestDBStageMonitor::test_db_monitor_rejects_non_select_query PASSED [ 62%]
+tests/test_monitor.py::TestDBStageMonitor::test_db_monitor_rejects_query_with_semicolon PASSED [ 65%]
+tests/test_monitor.py::TestDBStageMonitor::test_db_monitor_rejects_empty_query PASSED [ 68%]
+tests/test_monitor.py::TestDBStageMonitor::test_db_monitor_uses_readonly_connection PASSED [ 72%]
+tests/test_monitor.py::TestHTTPStageMonitorValidation::test_http_monitor_rejects_invalid_method PASSED [ 75%]
+tests/test_monitor.py::TestHTTPStageMonitorValidation::test_http_monitor_rejects_delete_method PASSED [ 79%]
+tests/test_monitor.py::TestCreateMonitor::test_create_http_monitor PASSED [ 82%]
+tests/test_monitor.py::TestCreateMonitor::test_create_file_monitor PASSED [ 86%]
+tests/test_monitor.py::TestCreateMonitor::test_create_db_monitor PASSED  [ 89%]
+tests/test_monitor.py::TestCreateMonitor::test_create_monitor_unknown_type PASSED [ 93%]
+tests/test_monitor.py::TestCreateMonitor::test_create_db_monitor_missing_criteria PASSED [ 96%]
+tests/test_monitor.py::TestCreateMonitor::test_create_http_monitor_post_with_body PASSED [100%]
+
+============================= 29 passed in 13.82s ==============================

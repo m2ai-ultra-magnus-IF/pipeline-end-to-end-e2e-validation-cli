@@ -1,0 +1,14 @@
+$ venv/bin/python -m src.cli --help
+
+Usage: python -m src.cli [OPTIONS] COMMAND [ARGS]...
+
+  Pipeline E2E Validation CLI - Validate multi-stage pipeline integrations.
+
+Options:
+  --version  Show the version and exit.
+  --help     Show this message and exit.
+
+Commands:
+  report    Generate pass/fail report with timing data for a validation run.
+  status    Check status of running or completed validations.
+  validate  Run a single E2E pipeline validation.

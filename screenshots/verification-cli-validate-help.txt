@@ -1,0 +1,11 @@
+Usage: python -m src.cli validate [OPTIONS]
+
+  Run a single E2E pipeline validation.
+
+Options:
+  -c, --config PATH         Path to pipeline configuration YAML file
+                            [required]
+  -t, --timeout INTEGER     Override global timeout in seconds
+  -o, --output [text|json]  Output format
+  --dry-run                 Validate config without running pipeline
+  --help                    Show this message and exit.

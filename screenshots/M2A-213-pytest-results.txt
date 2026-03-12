@@ -1,0 +1,56 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- /home/apexaipc/projects/metroplex/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w2
+configfile: pytest.ini (WARNING: ignoring pytest config in pyproject.toml!)
+plugins: anyio-4.12.1, mock-3.15.1
+collecting ... collected 46 items
+
+tests/test_config.py::test_load_simple_config PASSED                     [  2%]
+tests/test_config.py::test_load_missing_file PASSED                      [  4%]
+tests/test_config.py::test_load_invalid_config PASSED                    [  6%]
+tests/test_config.py::test_stage_timeout_default PASSED                  [  8%]
+tests/test_config.py::test_http_stage_missing_endpoint PASSED            [ 10%]
+tests/test_config.py::test_file_stage_missing_watch_path PASSED          [ 13%]
+tests/test_config.py::test_invalid_timeout PASSED                        [ 15%]
+tests/test_config.py::test_invalid_poll_interval PASSED                  [ 17%]
+tests/test_config.py::test_invalid_stage_type PASSED                     [ 19%]
+tests/test_config.py::test_pipeline_with_no_stages PASSED                [ 21%]
+tests/test_config.py::test_stage_with_headers PASSED                     [ 23%]
+tests/test_config.py::test_stage_with_file_pattern PASSED                [ 26%]
+tests/test_config.py::test_global_timeout_default PASSED                 [ 28%]
+tests/test_config.py::test_global_timeout_custom PASSED                  [ 30%]
+tests/test_config.py::test_multiple_stages PASSED                        [ 32%]
+tests/test_config.py::test_empty_pipeline_name PASSED                    [ 34%]
+tests/test_config.py::test_whitespace_pipeline_name PASSED               [ 36%]
+tests/test_config.py::test_empty_stage_name PASSED                       [ 39%]
+tests/test_config.py::test_whitespace_stage_name PASSED                  [ 41%]
+tests/test_config.py::test_invalid_global_timeout PASSED                 [ 43%]
+tests/test_config.py::test_invalid_http_method PASSED                    [ 45%]
+tests/test_config.py::test_post_method_with_body PASSED                  [ 47%]
+tests/test_config.py::test_invalid_headers_type PASSED                   [ 50%]
+tests/test_config.py::test_method_case_insensitive PASSED                [ 52%]
+tests/test_config.py::test_pipeline_name_trimmed PASSED                  [ 54%]
+tests/test_config.py::test_stage_name_trimmed PASSED                     [ 56%]
+tests/test_config.py::test_path_traversal_in_watch_path PASSED           [ 58%]
+tests/test_config.py::test_path_traversal_relative_in_watch_path PASSED  [ 60%]
+tests/test_config.py::test_endpoint_file_scheme_rejected PASSED          [ 63%]
+tests/test_config.py::test_endpoint_gopher_scheme_rejected PASSED        [ 65%]
+tests/test_config.py::test_endpoint_ftp_scheme_rejected PASSED           [ 67%]
+tests/test_config.py::test_endpoint_no_scheme_rejected PASSED            [ 69%]
+tests/test_config.py::test_endpoint_http_scheme_accepted PASSED          [ 71%]
+tests/test_config.py::test_endpoint_https_scheme_accepted PASSED         [ 73%]
+tests/test_config.py::test_header_with_newline_in_value_rejected PASSED  [ 76%]
+tests/test_config.py::test_header_with_cr_in_value_rejected PASSED       [ 78%]
+tests/test_config.py::test_header_with_lf_in_value_rejected PASSED       [ 80%]
+tests/test_config.py::test_header_with_newline_in_name_rejected PASSED   [ 82%]
+tests/test_config.py::test_duplicate_stage_names_rejected PASSED         [ 84%]
+tests/test_config.py::test_duplicate_stage_names_case_sensitive PASSED   [ 86%]
+tests/test_config.py::test_watch_path_with_null_byte_rejected PASSED     [ 89%]
+tests/test_config.py::test_endpoint_uppercase_scheme_accepted PASSED     [ 91%]
+tests/test_config.py::test_endpoint_mixed_case_scheme_accepted PASSED    [ 93%]
+tests/test_config.py::test_header_value_with_null_byte_rejected PASSED   [ 95%]
+tests/test_config.py::test_header_name_with_null_byte_rejected PASSED    [ 97%]
+tests/test_config.py::test_config_file_too_large_rejected PASSED         [100%]
+
+============================== 46 passed in 0.12s ==============================

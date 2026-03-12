@@ -1,0 +1,8 @@
+$ venv/bin/python -m src.cli validate --config config/pipeline-example.yml --dry-run
+
+Loading pipeline configuration from: config/pipeline-example.yml
+Dry run mode - configuration is valid.
+Pipeline: example-pipeline
+Stages: 2
+
+SUCCESS: Configuration validated successfully!

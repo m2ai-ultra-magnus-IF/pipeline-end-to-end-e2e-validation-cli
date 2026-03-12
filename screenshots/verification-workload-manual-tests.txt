@@ -1,0 +1,40 @@
+======================================================================
+WORKLOAD GENERATOR TEST VERIFICATION - M2A-214
+======================================================================
+
+[1] HTTP WORKLOAD GENERATION
+----------------------------------------------------------------------
+Workload ID:      55fabd59-bfe2-4f1e-b51f-23f57f9873b2
+Workload Type:    http
+Created At:       2026-03-12T00:05:37.331390
+Pipeline Name:    api-pipeline
+Payload Preview:
+{
+  "workload_id": "55fabd59-bfe2-4f1e-b51f-23f57f9873b2",
+  "pipeline_name": "api-pipeline",
+  "timestamp": "2026-03-12T00:05:37.331361",
+  "type": "synthetic_validation",
+  "data": {
+    "test_value": "test_55fabd59",
+    "created_at": 1773273937.3313785,
+    "user": "test123"
+  }
+}...
+
+[2] JSON FILE WORKLOAD GENERATION
+----------------------------------------------------------------------
+Workload ID:      44752dfd-1b83-402e-8caa-7e6230734560
+Workload Type:    file
+File Path:        /tmp/tmp47cmqwmd/test_data_44752dfd.json
+File Name:        test_data_44752dfd.json
+File Format:      json
+File Content:
+{
+  "workload_id": "44752dfd-1b83-402e-8caa-7e6230734560",
+  "pipeline_name": "file-pipeline",
+  "timestamp": "2026-03-12T00:05:37.332035",
+  "type": "synthetic_file_validation"
+}
+
+[3] XML FILE WORKLOAD GENERATION
+----------------------------------------------------------------------

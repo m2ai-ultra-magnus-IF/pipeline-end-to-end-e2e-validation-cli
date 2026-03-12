@@ -1,0 +1,4 @@
+Loading pipeline configuration from: config/pipeline-example.yml
+Dry run mode - configuration is valid.
+Pipeline: example-pipeline
+Stages: 2

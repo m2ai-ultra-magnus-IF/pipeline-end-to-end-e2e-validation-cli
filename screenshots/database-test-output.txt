@@ -1,0 +1,43 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w6/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w6
+configfile: pytest.ini (WARNING: ignoring pytest config in pyproject.toml!)
+plugins: mock-3.15.1
+collecting ... collected 33 items
+
+tests/test_database.py::TestDatabaseInitialization::test_initialize_creates_tables PASSED [  3%]
+tests/test_database.py::TestDatabaseInitialization::test_initialize_creates_indexes PASSED [  6%]
+tests/test_database.py::TestDatabaseInitialization::test_initialize_wal_mode PASSED [  9%]
+tests/test_database.py::TestDatabaseInitialization::test_initialize_foreign_keys_enabled PASSED [ 12%]
+tests/test_database.py::TestDatabaseInitialization::test_initialize_creates_directory PASSED [ 15%]
+tests/test_database.py::TestValidationRuns::test_create_run PASSED       [ 18%]
+tests/test_database.py::TestValidationRuns::test_create_run_with_default_config PASSED [ 21%]
+tests/test_database.py::TestValidationRuns::test_update_run_success PASSED [ 24%]
+tests/test_database.py::TestValidationRuns::test_update_run_failure PASSED [ 27%]
+tests/test_database.py::TestValidationRuns::test_get_run_nonexistent PASSED [ 30%]
+tests/test_database.py::TestValidationRuns::test_get_recent_runs PASSED  [ 33%]
+tests/test_database.py::TestValidationRuns::test_get_recent_runs_default_limit PASSED [ 36%]
+tests/test_database.py::TestValidationRuns::test_get_runs_by_status PASSED [ 39%]
+tests/test_database.py::TestValidationRuns::test_get_runs_by_status_with_limit PASSED [ 42%]
+tests/test_database.py::TestValidationRuns::test_delete_run PASSED       [ 45%]
+tests/test_database.py::TestValidationRuns::test_delete_run_cascades PASSED [ 48%]
+tests/test_database.py::TestStageResults::test_create_stage_result PASSED [ 51%]
+tests/test_database.py::TestStageResults::test_update_stage_result_success PASSED [ 54%]
+tests/test_database.py::TestStageResults::test_update_stage_result_failure PASSED [ 57%]
+tests/test_database.py::TestStageResults::test_get_stage_results_multiple PASSED [ 60%]
+tests/test_database.py::TestStageResults::test_get_stage_results_empty PASSED [ 63%]
+tests/test_database.py::TestStageResults::test_stage_result_with_datetime_in_details PASSED [ 66%]
+tests/test_database.py::TestWorkloadTracking::test_track_workload PASSED [ 69%]
+tests/test_database.py::TestWorkloadTracking::test_track_workload_without_payload PASSED [ 72%]
+tests/test_database.py::TestWorkloadTracking::test_track_multiple_workloads PASSED [ 75%]
+tests/test_database.py::TestWorkloadTracking::test_get_workloads_empty PASSED [ 78%]
+tests/test_database.py::TestWorkloadTracking::test_workload_with_datetime_in_payload PASSED [ 81%]
+tests/test_database.py::TestContextManager::test_context_manager_usage PASSED [ 84%]
+tests/test_database.py::TestContextManager::test_context_manager_exception_handling PASSED [ 87%]
+tests/test_database.py::TestInMemoryDatabase::test_memory_db_basic_operations PASSED [ 90%]
+tests/test_database.py::TestInMemoryDatabase::test_memory_db_full_workflow PASSED [ 93%]
+tests/test_database.py::TestDatabaseIntegration::test_complete_validation_workflow PASSED [ 96%]
+tests/test_database.py::TestDatabaseIntegration::test_concurrent_runs PASSED [100%]
+
+============================== 33 passed in 2.15s ==============================

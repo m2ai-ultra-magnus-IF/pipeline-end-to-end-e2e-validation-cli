@@ -1,0 +1,60 @@
+pipeline:
+  name: phase3-demo-pipeline
+  description: Demonstrates Phase 3 features - retry, auth, and webhooks
+  global_timeout: 300
+  webhook_url: http://localhost:9999/webhook
+  webhook_auth: my-demo-token
+
+  stages:
+    # Stage with retry configuration
+    - name: api-with-retry
+      type: http
+      endpoint: http://httpbin.org/status/200
+      method: GET
+      timeout: 30
+      poll_interval: 2
+      max_retries: 3
+      retry_delay: 1.0
+      success_criteria:
+        status_code: 200
+
+    # Stage with Bearer token authentication
+    - name: api-with-bearer-auth
+      type: http
+      endpoint: http://httpbin.org/bearer
+      method: GET
+      timeout: 30
+      auth:
+        type: bearer
+        credentials:
+          token: demo-token-12345
+      success_criteria:
+        status_code: 200
+
+    # Stage with Basic authentication
+    - name: api-with-basic-auth
+      type: http
+      endpoint: http://httpbin.org/basic-auth/user/pass
+      method: GET
+      timeout: 30
+      auth:
+        type: basic
+        credentials:
+          username: user
+          password: pass
+      success_criteria:
+        status_code: 200
+
+    # Stage with API key authentication
+    - name: api-with-api-key
+      type: http
+      endpoint: http://httpbin.org/headers
+      method: GET
+      timeout: 30
+      auth:
+        type: api_key
+        credentials:
+          header_name: X-API-Key
+          api_key: abc123xyz
+      success_criteria:
+        status_code: 200

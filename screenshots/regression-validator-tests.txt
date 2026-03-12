@@ -1,0 +1,102 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0 -- /home/apexaipc/projects/metroplex/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w5
+configfile: pytest.ini (WARNING: ignoring pytest config in pyproject.toml!)
+plugins: anyio-4.12.1, mock-3.15.1
+collecting ... collected 9 items
+
+tests/test_validator.py::test_validation_engine_creates_run PASSED       [ 11%]
+tests/test_validator.py::test_validation_engine_with_empty_stages PASSED [ 22%]
+tests/test_validator.py::test_validation_engine_with_http_stage_success PASSED [ 33%]
+tests/test_validator.py::test_validation_engine_with_failed_stage PASSED [ 44%]
+tests/test_validator.py::test_validation_engine_stops_on_failure PASSED  [ 55%]
+tests/test_validator.py::test_get_result_summary PASSED                  [ 66%]
+tests/test_validator.py::test_get_result_summary_with_failures PASSED    [ 77%]
+tests/test_validator.py::test_get_result_summary_not_found PASSED        [ 88%]
+tests/test_validator.py::test_validation_engine_error_handling PASSED    [100%]
+
+=============================== warnings summary ===============================
+tests/test_validator.py::test_validation_engine_creates_run
+tests/test_validator.py::test_validation_engine_with_empty_stages
+tests/test_validator.py::test_validation_engine_with_http_stage_success
+tests/test_validator.py::test_validation_engine_with_failed_stage
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_validation_engine_error_handling
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w5/src/database.py:87: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    (pipeline_name, "running", datetime.utcnow().isoformat(), config_path)
+
+tests/test_validator.py::test_validation_engine_creates_run
+tests/test_validator.py::test_validation_engine_with_empty_stages
+tests/test_validator.py::test_validation_engine_with_http_stage_success
+tests/test_validator.py::test_validation_engine_with_failed_stage
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_validation_engine_error_handling
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w5/src/database.py:99: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    (status, datetime.utcnow().isoformat(), total_duration, error_message, run_id)
+
+tests/test_validator.py::test_validation_engine_with_http_stage_success
+tests/test_validator.py::test_validation_engine_with_failed_stage
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_validation_engine_error_handling
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w5/src/database.py:110: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    (run_id, stage_name, stage_type, "running", datetime.utcnow().isoformat())
+
+tests/test_validator.py::test_validation_engine_with_http_stage_success
+tests/test_validator.py::test_validation_engine_with_failed_stage
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_validation_engine_error_handling
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w5/src/workload.py:31: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "timestamp": datetime.utcnow().isoformat(),
+
+tests/test_validator.py::test_validation_engine_with_http_stage_success
+tests/test_validator.py::test_validation_engine_with_failed_stage
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_validation_engine_error_handling
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w5/src/workload.py:44: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    created_at=datetime.utcnow().isoformat(),
+
+tests/test_validator.py::test_validation_engine_with_http_stage_success
+tests/test_validator.py::test_validation_engine_with_failed_stage
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_validation_engine_error_handling
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w5/src/database.py:134: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    (run_id, workload_id, workload_type, datetime.utcnow().isoformat(),
+
+tests/test_validator.py::test_validation_engine_with_http_stage_success
+tests/test_validator.py::test_validation_engine_with_failed_stage
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_validation_engine_stops_on_failure
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary
+tests/test_validator.py::test_get_result_summary_with_failures
+tests/test_validator.py::test_get_result_summary_with_failures
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w5/src/database.py:122: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    (status, datetime.utcnow().isoformat(), duration, error_message,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 9 passed, 60 warnings in 0.85s ========================

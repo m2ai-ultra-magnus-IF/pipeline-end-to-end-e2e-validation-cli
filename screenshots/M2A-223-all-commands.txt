@@ -1,0 +1,95 @@
+Pipeline E2E Validation CLI - Command Demonstrations
+=====================================================
+
+1. HELP COMMAND
+---------------
+$ venv/bin/python -m src.cli --help
+
+Usage: python -m src.cli [OPTIONS] COMMAND [ARGS]...
+
+  Pipeline E2E Validation CLI - Validate multi-stage pipeline integrations.
+
+Options:
+  --version  Show the version and exit.
+  --help     Show this message and exit.
+
+Commands:
+  report    Generate pass/fail report with timing data for a validation run.
+  status    Check status of running or completed validations.
+  validate  Run a single E2E pipeline validation.
+
+
+2. VALIDATE HELP
+----------------
+$ venv/bin/python -m src.cli validate --help
+
+Usage: python -m src.cli validate [OPTIONS]
+
+  Run a single E2E pipeline validation.
+
+Options:
+  -c, --config PATH         Path to pipeline configuration YAML file [required]
+  -t, --timeout INTEGER     Override global timeout in seconds
+  -o, --output [text|json]  Output format
+  --dry-run                 Validate config without running pipeline
+  --help                    Show this message and exit.
+
+
+3. DRY RUN VALIDATION
+---------------------
+$ venv/bin/python -m src.cli validate --config config/pipeline-example.yml --dry-run
+
+Loading pipeline configuration from: config/pipeline-example.yml
+Dry run mode - configuration is valid.
+Pipeline: example-pipeline
+Stages: 2
+
+
+4. STATUS CHECK
+---------------
+$ venv/bin/python -m src.cli status
+
+No validation runs found.
+
+
+5. PROJECT STRUCTURE
+--------------------
+Complete file structure created:
+
+src/
+  __init__.py
+  cli.py - Click-based CLI interface
+  config.py - YAML configuration parser
+  database.py - SQLite database layer
+  validator.py - Core validation engine
+  monitor.py - Stage monitoring (HTTP/File)
+  workload.py - Synthetic workload generator
+  watcher.py - File system watcher
+  reporter.py - Report generation
+  pipeline.py - Pipeline management
+  main.py - Entry point
+
+tests/
+  __init__.py
+  test_cli.py - CLI interface tests
+  test_config.py - Configuration parsing tests
+  test_pipeline.py - Pipeline management tests
+  test_validator.py - Validation engine tests
+  test_watcher.py - File watcher tests
+
+config/
+  pipeline-example.yml - Example pipeline configuration
+
+docs/
+  usage.md - Usage documentation
+  configuration.md - Configuration reference
+  examples.md - Example configurations
+
+Configuration Files:
+  requirements.txt - Python dependencies
+  pyproject.toml - Project metadata and build config
+  pytest.ini - Pytest configuration
+  config.yaml - Global configuration
+  .env.example - Environment variables template
+
+All 12 tests PASSED successfully!

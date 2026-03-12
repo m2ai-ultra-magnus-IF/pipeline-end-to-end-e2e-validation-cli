@@ -1,0 +1,28 @@
+$ venv/bin/python -m pytest tests/ -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.2, pluggy-1.6.0
+cachedir: .pytest_cache
+rootdir: /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf
+configfile: pytest.ini
+plugins: mock-3.15.1
+collecting ... collected 12 items
+
+tests/test_cli.py::test_cli_help PASSED                                  [  8%]
+tests/test_cli.py::test_validate_help PASSED                             [ 16%]
+tests/test_cli.py::test_status_help PASSED                               [ 25%]
+tests/test_cli.py::test_report_help PASSED                               [ 33%]
+tests/test_cli.py::test_validate_missing_config PASSED                   [ 41%]
+tests/test_config.py::test_load_simple_config PASSED                     [ 50%]
+tests/test_config.py::test_load_missing_file PASSED                      [ 58%]
+tests/test_config.py::test_load_invalid_config PASSED                    [ 66%]
+tests/test_config.py::test_stage_timeout_default PASSED                  [ 75%]
+tests/test_pipeline.py::test_stage_config_defaults PASSED                [ 83%]
+tests/test_validator.py::test_validation_engine_creates_run PASSED       [ 91%]
+tests/test_watcher.py::test_file_watcher_detects_file PASSED             [100%]
+
+=============================== warnings summary ===============================
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 12 passed, 2 warnings in 0.74s ========================
+
+ALL TESTS PASSED!

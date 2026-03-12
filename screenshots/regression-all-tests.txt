@@ -1,0 +1,10 @@
+tests/test_workload.py::test_generate_xml_data_with_schema
+tests/test_workload.py::test_xml_data_contains_unique_ids
+tests/test_workload.py::test_xml_data_contains_unique_ids
+tests/test_workload.py::test_xml_data_contains_unique_ids
+tests/test_workload.py::test_xml_data_complex_nested_structure
+  /home/apexaipc/projects/yce-harness/generations/um-pipeline-end-to-end-e2e-validation-cli-214a34e3-8bf/.workers/w3/src/workload.py:131: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "timestamp": datetime.utcnow().isoformat(),
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 36 passed, 40 warnings in 0.82s ========================

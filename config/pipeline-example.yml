@@ -1,0 +1,18 @@
+pipeline:
+  name: example-pipeline
+  description: Example pipeline for testing the validator
+  global_timeout: 300
+  stages:
+    - name: api-health-check
+      type: http
+      endpoint: http://httpbin.org/status/200
+      timeout: 30
+      poll_interval: 2
+      success_criteria:
+        status_code: 200
+    - name: file-output-check
+      type: file
+      watch_path: /tmp/pipeline_test_output
+      file_pattern: "*.done"
+      timeout: 10
+      poll_interval: 1

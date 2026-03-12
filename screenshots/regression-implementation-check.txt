@@ -1,0 +1,15 @@
+=== ValidationResult dataclass ===
+Fields: dict_keys(['run_id', 'pipeline_name', 'status', 'total_duration', 'stage_count', 'passed_stages', 'failed_stages', 'error_message'])
+
+=== ValidationEngine methods ===
+Public methods: ['get_result_summary', 'run']
+
+=== get_result_summary signature ===
+Signature: (self, run_id: int) -> Optional[src.validator.ValidationResult]
+
+=== Checking for threading.Timer usage ===
+PASS: Uses threading.Timer for cross-platform timeout
+
+PASS: Does not use signal.SIGALRM
+
+PASS: Raises ValueError for unknown stage types

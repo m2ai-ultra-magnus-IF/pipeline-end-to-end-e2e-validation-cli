@@ -1,0 +1,12 @@
+# Pipeline Validator Global Configuration
+database:
+  path: "data/pipeline_validator.db"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+defaults:
+  timeout: 60
+  poll_interval: 2
+  max_retries: 3

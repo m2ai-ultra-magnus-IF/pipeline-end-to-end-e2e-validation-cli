@@ -1,0 +1,85 @@
+{
+  "initialized": true,
+  "created_at": "2026-03-11T23:17:26Z",
+  "team_key": "M2A",
+  "team_id": "488a02b5-c546-4242-95fb-bf6caf038fa1",
+  "project_name": "Pipeline E2E Validation CLI",
+  "project_id": "0986d343-aff9-40d5-8a26-6d96e7e78d2b",
+  "project_slug": "017f62442731",
+  "meta_issue_id": "M2A-212",
+  "total_issues": 12,
+  "issues": [
+    {
+      "id": "M2A-211",
+      "title": "Issue 1: Key Components Architecture",
+      "status": "Backlog",
+      "priority": "High"
+    },
+    {
+      "id": "M2A-219",
+      "title": "Issue 2: CLI Interface (cli.py)",
+      "status": "Backlog",
+      "priority": "High"
+    },
+    {
+      "id": "M2A-213",
+      "title": "Issue 3: Pipeline Configuration Parser (config.py)",
+      "status": "Backlog",
+      "priority": "High"
+    },
+    {
+      "id": "M2A-214",
+      "title": "Issue 4: Synthetic Workload Generator (workload.py)",
+      "status": "Backlog",
+      "priority": "High"
+    },
+    {
+      "id": "M2A-215",
+      "title": "Issue 5: Stage Monitor (monitor.py)",
+      "status": "Backlog",
+      "priority": "High"
+    },
+    {
+      "id": "M2A-216",
+      "title": "Issue 6: Validation Engine (validator.py)",
+      "status": "Backlog",
+      "priority": "Urgent"
+    },
+    {
+      "id": "M2A-217",
+      "title": "Issue 7: Results Storage - SQLite Database (database.py)",
+      "status": "Backlog",
+      "priority": "High"
+    },
+    {
+      "id": "M2A-218",
+      "title": "Issue 8: Report Generator (reporter.py)",
+      "status": "Backlog",
+      "priority": "High"
+    },
+    {
+      "id": "M2A-220",
+      "title": "Issue 9: Phase 1 - Core Validation Flow",
+      "status": "Backlog",
+      "priority": "Urgent"
+    },
+    {
+      "id": "M2A-221",
+      "title": "Issue 10: Phase 2 - Timing & Reporting",
+      "status": "Backlog",
+      "priority": "High"
+    },
+    {
+      "id": "M2A-222",
+      "title": "Issue 11: Phase 3 - Polish & Reliability",
+      "status": "Backlog",
+      "priority": "Medium"
+    },
+    {
+      "id": "M2A-223",
+      "title": "Issue 12: File Structure & Project Setup",
+      "status": "Backlog",
+      "priority": "High"
+    }
+  ]
+}
